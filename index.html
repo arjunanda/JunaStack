@@ -8,13 +8,78 @@
     </title>
     <meta
       name="description"
-      content="JunaStack menyediakan solusi digital profesional mulai dari pembuatan website, tools otomasi bisnis, hingga setup server dan deployment. Cepat, aman, dan siap scale."
+      content="JunaStack: Solusi website premium, otomasi bisnis (bot WhatsApp), dan setup server profesional. Cepat, aman, dan siap scale."
     />
     <meta
       name="keywords"
-      content="JunaStack, jasa pembuatan website, otomasi bisnis, setup server, software house jakarta, web development, bot whatsapp, digital solution"
+      content="JunaStack, jasa pembuatan website, otomasi bisnis, setup server, software house jakarta, web development jakarta, bot whatsapp, digital agency indonesia"
     />
     <meta name="author" content="JunaStack" />
+    <meta name="robots" content="index, follow" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="revisit-after" content="7 days" />
+    <meta name="language" content="Indonesian" />
+    <meta name="geo.region" content="ID" />
+    <meta name="geo.placename" content="Jakarta" />
+
+    <!-- Canonical Link -->
+    <link rel="canonical" href="https://junastack.com/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://junastack.com/" />
+    <meta
+      property="og:title"
+      content="JunaStack - Solusi Digital Profesional: Website, Otomasi & Server"
+    />
+    <meta
+      property="og:description"
+      content="Tingkatkan bisnis Anda dengan website premium, otomasi cerdas, dan infrastruktur server yang handal dari JunaStack."
+    />
+    <meta
+      property="og:image"
+      content="https://junastack.com/assets/og-image.png"
+    />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://junastack.com/" />
+    <meta
+      property="twitter:title"
+      content="JunaStack - Solusi Digital Profesional: Website, Otomasi & Server"
+    />
+    <meta
+      property="twitter:description"
+      content="Tingkatkan bisnis Anda dengan website premium, otomasi cerdas, dan infrastruktur server yang handal dari JunaStack."
+    />
+    <meta
+      property="twitter:image"
+      content="https://junastack.com/assets/og-image.png"
+    />
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "JunaStack",
+        "image": "https://junastack.com/assets/logo.png",
+        "url": "https://junastack.com/",
+        "telephone": "+6285714129324",
+        "priceRange": "IDR 300,000 - IDR 10,000,000+",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jakarta",
+          "addressLocality": "Jakarta",
+          "addressRegion": "DKI Jakarta",
+          "addressCountry": "ID"
+        },
+        "description": "JunaStack menyediakan solusi digital profesional mulai dari pembuatan website premium, tools otomasi bisnis (bot WhatsApp), hingga setup server dan deployment.",
+        "sameAs": ["https://github.com/arjunanda"]
+      }
+    </script>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/logo.png" />
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
       html {
@@ -30,43 +95,84 @@
           transform: translateY(0);
         }
       }
+      @keyframes glowPulse {
+        0%,
+        100% {
+          box-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+        }
+        50% {
+          box-shadow: 0 0 20px rgba(59, 130, 246, 0.6);
+        }
+      }
       .fade-in-up {
         animation: fadeInUp 0.6s ease-out forwards;
       }
       .gradient-text {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
+        display: inline-block;
+      }
+      .glass-card {
+        background: rgba(30, 41, 59, 0.5);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      .glow-border:hover {
+        border-color: rgba(59, 130, 246, 0.5);
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.2);
+      }
+      .nav-blur {
+        background: rgba(3, 7, 18, 0.85);
+        backdrop-filter: blur(12px);
+      }
+      .glow-button {
+        transition: all 0.3s ease;
+      }
+      .glow-button:hover {
+        box-shadow: 0 0 25px rgba(37, 99, 235, 0.6);
+        transform: translateY(-2px);
+      }
+      .text-glow {
+        text-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
       }
     </style>
   </head>
-  <body class="bg-gray-50">
+  <body
+    class="bg-[#030712] text-gray-100 selection:bg-blue-500 selection:text-white"
+  >
     <!-- Navigation -->
-    <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+    <nav class="nav-blur border-b border-gray-800/50 fixed w-full top-0 z-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between items-center h-16">
           <div class="flex items-center gap-8">
-            <a href="#" class="text-2xl font-bold gradient-text">JunaStack</a>
+            <a href="#" class="flex items-center">
+              <img
+                src="assets/logo.png"
+                alt="JunaStack Logo"
+                class="h-10 w-auto"
+              />
+            </a>
             <div class="hidden md:flex items-center gap-6">
               <a
                 href="#layanan"
-                class="text-gray-600 hover:text-purple-600 transition font-medium"
+                class="text-gray-400 hover:text-blue-400 transition font-medium"
                 >Layanan</a
               >
               <a
                 href="#portfolio"
-                class="text-gray-600 hover:text-purple-600 transition font-medium"
+                class="text-gray-400 hover:text-blue-400 transition font-medium"
                 >Portofolio</a
               >
               <a
                 href="#paket"
-                class="text-gray-600 hover:text-purple-600 transition font-medium"
+                class="text-gray-400 hover:text-blue-400 transition font-medium"
                 >Harga</a
               >
               <a
                 href="#faq"
-                class="text-gray-600 hover:text-purple-600 transition font-medium"
+                class="text-gray-400 hover:text-blue-400 transition font-medium"
                 >FAQ</a
               >
             </div>
@@ -75,7 +181,7 @@
             <a
               href="https://github.com/arjunanda"
               target="_blank"
-              class="text-gray-600 hover:text-gray-900 transition"
+              class="text-gray-400 hover:text-white transition"
               title="GitHub Profile"
             >
               <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -89,7 +195,7 @@
             <a
               href="https://wa.me/6285714129324"
               target="_blank"
-              class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition font-medium"
+              class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition font-medium shadow-lg shadow-blue-900/40 glow-button"
             >
               Hubungi Kami
             </a>
@@ -99,51 +205,73 @@
     </nav>
 
     <!-- Hero Section -->
-    <section
-      class="pt-32 pb-20 px-4 bg-gradient-to-br from-purple-50 to-blue-50"
-    >
-      <div class="max-w-7xl mx-auto text-center">
+    <section class="pt-48 pb-32 px-4 relative overflow-hidden bg-[#030712]">
+      <!-- Background Decorations -->
+      <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <div
+          class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-blue-600/20 blur-[120px] rounded-full"
+        ></div>
+        <div
+          class="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-blue-500/10 blur-[100px] rounded-full"
+        ></div>
+      </div>
+      <div
+        class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px] pointer-events-none"
+      ></div>
+      <div class="max-w-7xl mx-auto text-center relative z-10">
+        <div
+          class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wide text-blue-400 uppercase bg-blue-900/20 border border-blue-800/50 rounded-full fade-in-up"
+        >
+          Software House & Digital Agency
+        </div>
         <h1
-          class="text-4xl md:text-6xl font-bold text-gray-900 mb-6 fade-in-up"
+          class="text-5xl md:text-7xl font-extrabold text-white mb-8 tracking-tight fade-in-up"
         >
-          Solusi Digital Cepat, Aman, dan Siap
-          <span class="gradient-text">Scale</span>
+          Solusi Digital Cepat, Aman,<br />
+          dan Siap <span class="gradient-text text-glow">Scale</span>
         </h1>
-        <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto fade-in-up">
-          Kami melayani pembuatan website, tools otomasi bisnis, setup server,
-          dan deployment aplikasi dengan standar profesional.
-        </p>
-        <a
-          href="https://wa.me/6285714129324?text=Halo%20JunaStack,%20saya%20tertarik%20untuk%20konsultasi%20tentang%20layanan%20digital"
-          target="_blank"
-          class="bg-purple-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-purple-700 transition transform hover:scale-105 shadow-lg fade-in-up inline-block"
+        <p
+          class="text-xl text-gray-400 mb-10 max-w-3xl mx-auto fade-in-up leading-relaxed"
         >
-          Konsultasi Gratis Sekarang →
-        </a>
-        <p class="text-sm text-gray-500 mt-4">Respon cepat dalam 24 jam</p>
+          Kami menghadirkan pembuatan website premium, otomasi bisnis cerdas,
+          dan infrastruktur server handal yang siap mengakselerasi bisnis Anda.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-up">
+          <a
+            href="https://wa.me/6285714129324?text=Halo%20JunaStack,%20saya%20tertarik%20untuk%20konsultasi%20tentang%20layanan%20digital"
+            target="_blank"
+            class="bg-blue-600 text-white px-10 py-4 rounded-xl text-lg font-bold hover:bg-blue-500 transition shadow-xl shadow-blue-700/20 glow-button"
+          >
+            Konsultasi Gratis Sekarang →
+          </a>
+        </div>
       </div>
     </section>
 
     <!-- Layanan Utama -->
-    <section id="layanan" class="py-20 px-4 bg-white">
+    <section id="layanan" class="py-24 px-4 bg-[#030712] relative">
       <div class="max-w-7xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
-          Layanan Kami
-        </h2>
-        <p class="text-gray-600 text-center mb-12">
-          Solusi lengkap untuk kebutuhan digital bisnis Anda
-        </p>
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Layanan Unggulan</h2>
+          <div
+            class="h-1.5 w-20 bg-blue-600 mx-auto rounded-full mb-6 shadow-[0_0_10px_rgba(37,99,235,1)]"
+          ></div>
+          <p class="text-gray-400 max-w-2xl mx-auto">
+            Solusi teknologi end-to-end yang dirancang untuk efisiensi dan
+            skalabilitas bisnis modern.
+          </p>
+        </div>
 
         <div class="grid md:grid-cols-3 gap-8">
           <!-- Website Development -->
           <div
-            class="bg-gradient-to-br from-purple-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition"
+            class="glass-card p-8 rounded-2xl glow-border transition duration-500"
           >
             <div
-              class="w-16 h-16 bg-purple-600 rounded-lg flex items-center justify-center mb-6"
+              class="w-14 h-14 bg-blue-600/20 rounded-xl flex items-center justify-center mb-8 border border-blue-500/30"
             >
               <svg
-                class="w-8 h-8 text-white"
+                class="w-7 h-7 text-blue-400"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -157,35 +285,35 @@
               </svg>
             </div>
             <h3 class="text-2xl font-bold mb-4">Website Development</h3>
-            <p class="text-gray-600 mb-6">
-              Landing page, company profile, toko online, hingga web app custom
-              sesuai kebutuhan bisnis Anda.
+            <p class="text-gray-400 mb-6 leading-relaxed">
+              Landing page, company profile, hingga web app custom dengan UX/UI
+              premium dan SEO optimized.
             </p>
-            <ul class="space-y-2 text-gray-700">
-              <li class="flex items-start">
-                <span class="text-purple-600 mr-2">✓</span>
-                <span>Desain modern & responsif</span>
+            <ul class="space-y-3 text-gray-300">
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span>
+                Modern & Responsive
               </li>
-              <li class="flex items-start">
-                <span class="text-purple-600 mr-2">✓</span>
-                <span>SEO-friendly</span>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> High
+                Performance
               </li>
-              <li class="flex items-start">
-                <span class="text-purple-600 mr-2">✓</span>
-                <span>Loading cepat</span>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span>
+                Secure Infrastructure
               </li>
             </ul>
           </div>
 
           <!-- Otomasi Bisnis -->
           <div
-            class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition"
+            class="glass-card p-8 rounded-2xl glow-border transition duration-500"
           >
             <div
-              class="w-16 h-16 bg-blue-600 rounded-lg flex items-center justify-center mb-6"
+              class="w-14 h-14 bg-cyan-600/20 rounded-xl flex items-center justify-center mb-8 border border-cyan-500/30"
             >
               <svg
-                class="w-8 h-8 text-white"
+                class="w-7 h-7 text-cyan-400"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -199,35 +327,35 @@
               </svg>
             </div>
             <h3 class="text-2xl font-bold mb-4">Otomasi Bisnis</h3>
-            <p class="text-gray-600 mb-6">
-              Tools custom untuk otomasi laporan, integrasi sistem, bot
-              WhatsApp, dan proses operasional lainnya.
+            <p class="text-gray-400 mb-6 leading-relaxed">
+              Transformasi proses manual menjadi otomatis dengan tools custom,
+              integrasi API, dan bot pintar.
             </p>
-            <ul class="space-y-2 text-gray-700">
-              <li class="flex items-start">
-                <span class="text-blue-600 mr-2">✓</span>
-                <span>Hemat waktu & biaya</span>
+            <ul class="space-y-3 text-gray-300">
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-cyan-500 rounded-full"></span>
+                Efficiency Booster
               </li>
-              <li class="flex items-start">
-                <span class="text-blue-600 mr-2">✓</span>
-                <span>Minim human error</span>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-cyan-500 rounded-full"></span> Zero
+                Human Error
               </li>
-              <li class="flex items-start">
-                <span class="text-blue-600 mr-2">✓</span>
-                <span>Integrasi multi-platform</span>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-cyan-500 rounded-full"></span> 24/7
+                Automation
               </li>
             </ul>
           </div>
 
           <!-- Server & Deployment -->
           <div
-            class="bg-gradient-to-br from-indigo-50 to-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition"
+            class="glass-card p-8 rounded-2xl glow-border transition duration-500"
           >
             <div
-              class="w-16 h-16 bg-indigo-600 rounded-lg flex items-center justify-center mb-6"
+              class="w-14 h-14 bg-indigo-600/20 rounded-xl flex items-center justify-center mb-8 border border-indigo-500/30"
             >
               <svg
-                class="w-8 h-8 text-white"
+                class="w-7 h-7 text-indigo-400"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -240,23 +368,23 @@
                 ></path>
               </svg>
             </div>
-            <h3 class="text-2xl font-bold mb-4">Server & Deployment</h3>
-            <p class="text-gray-600 mb-6">
-              Setup server, konfigurasi domain, SSL, backup otomatis, dan
-              maintenance berkelanjutan.
+            <h3 class="text-2xl font-bold mb-4">Server & DevOps</h3>
+            <p class="text-gray-400 mb-6 leading-relaxed">
+              Setup cloud server, manajemen database, dan sistem deployment yang
+              aman dan teruji.
             </p>
-            <ul class="space-y-2 text-gray-700">
-              <li class="flex items-start">
-                <span class="text-indigo-600 mr-2">✓</span>
-                <span>Uptime 99.9%</span>
+            <ul class="space-y-3 text-gray-300">
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-indigo-500 rounded-full"></span>
+                99.9% Cloud Uptime
               </li>
-              <li class="flex items-start">
-                <span class="text-indigo-600 mr-2">✓</span>
-                <span>Security terjamin</span>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-indigo-500 rounded-full"></span>
+                Cyber Security
               </li>
-              <li class="flex items-start">
-                <span class="text-indigo-600 mr-2">✓</span>
-                <span>Support 24/7</span>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 bg-indigo-500 rounded-full"></span>
+                Auto Scalability
               </li>
             </ul>
           </div>
@@ -265,46 +393,71 @@
     </section>
 
     <!-- Keunggulan -->
-    <section id="keunggulan" class="py-20 px-4 bg-gray-50">
+    <section id="keunggulan" class="py-24 px-4 bg-[#0a0f1d]">
       <div class="max-w-7xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
-          Kenapa Pilih Kami?
-        </h2>
-        <p class="text-gray-600 text-center mb-12">
-          Lebih dari sekadar jasa pembuatan digital
-        </p>
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Mengapa Memilih Kami?
+          </h2>
+          <p class="text-gray-400">
+            Dedikasi kami untuk kualitas dan keberhasilan setiap projek digital
+            Anda.
+          </p>
+        </div>
 
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div class="bg-white p-6 rounded-lg shadow-md text-center">
-            <div class="text-4xl mb-4">⚡</div>
-            <h3 class="font-bold text-lg mb-2">Pengerjaan Cepat</h3>
-            <p class="text-gray-600 text-sm">
-              Kami paham waktu adalah uang. Projek selesai tepat waktu tanpa
-              kompromi kualitas.
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="p-6 rounded-2xl border border-gray-800 bg-[#030712] hover:bg-slate-900 transition flex flex-col items-center text-center"
+          >
+            <div
+              class="text-4xl mb-6 filter drop-shadow-[0_0_8px_rgba(255,255,255,0.2)]"
+            >
+              ⚡
+            </div>
+            <h3 class="font-bold text-lg mb-3">Pengerjaan Agresif</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Sprint development tanpa mengorbankan kualitas standar industri.
             </p>
           </div>
-          <div class="bg-white p-6 rounded-lg shadow-md text-center">
-            <div class="text-4xl mb-4">🛡️</div>
-            <h3 class="font-bold text-lg mb-2">Keamanan Terjamin</h3>
-            <p class="text-gray-600 text-sm">
-              Standar keamanan tinggi dengan SSL, backup rutin, dan proteksi
-              dari serangan cyber.
+          <div
+            class="p-6 rounded-2xl border border-gray-800 bg-[#030712] hover:bg-slate-900 transition flex flex-col items-center text-center"
+          >
+            <div
+              class="text-4xl mb-6 filter drop-shadow-[0_0_8px_rgba(255,255,255,0.2)]"
+            >
+              🛡️
+            </div>
+            <h3 class="font-bold text-lg mb-3">Keamanan Data</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Enkripsi standar tinggi dan proteksi berlapis dari serangan cyber.
             </p>
           </div>
-          <div class="bg-white p-6 rounded-lg shadow-md text-center">
-            <div class="text-4xl mb-4">💬</div>
-            <h3 class="font-bold text-lg mb-2">Komunikasi Lancar</h3>
-            <p class="text-gray-600 text-sm">
-              Update berkala, respon cepat, dan penjelasan yang mudah dipahami
-              untuk klien non-teknis.
+          <div
+            class="p-6 rounded-2xl border border-gray-800 bg-[#030712] hover:bg-slate-900 transition flex flex-col items-center text-center"
+          >
+            <div
+              class="text-4xl mb-6 filter drop-shadow-[0_0_8px_rgba(255,255,255,0.2)]"
+            >
+              💬
+            </div>
+            <h3 class="font-bold text-lg mb-3">Komunikasi Elit</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Update progress real-time lewat dashboard atau channel komunikasi
+              pilihan.
             </p>
           </div>
-          <div class="bg-white p-6 rounded-lg shadow-md text-center">
-            <div class="text-4xl mb-4">📈</div>
-            <h3 class="font-bold text-lg mb-2">Siap Scale</h3>
-            <p class="text-gray-600 text-sm">
-              Infrastruktur yang fleksibel, siap berkembang seiring pertumbuhan
-              bisnis Anda.
+          <div
+            class="p-6 rounded-2xl border border-gray-800 bg-[#030712] hover:bg-slate-900 transition flex flex-col items-center text-center"
+          >
+            <div
+              class="text-4xl mb-6 filter drop-shadow-[0_0_8px_rgba(255,255,255,0.2)]"
+            >
+              📈
+            </div>
+            <h3 class="font-bold text-lg mb-3">Solusi Visioner</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Arsitektur sistem yang dirancang matang untuk pertumbuhan masa
+              depan.
             </p>
           </div>
         </div>
@@ -312,150 +465,172 @@
     </section>
 
     <!-- Portfolio Section -->
-    <section id="portfolio" class="py-20 px-4 bg-white">
+    <section id="portfolio" class="py-24 px-4 bg-[#030712]">
       <div class="max-w-7xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
-          Portofolio Kami
-        </h2>
-        <p class="text-gray-600 text-center mb-12">
-          Beberapa projek yang telah kami selesaikan dengan kualitas terbaik
-        </p>
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Eksplorasi Karya</h2>
+          <div
+            class="h-1 w-20 bg-blue-600 mx-auto rounded-full mb-6 shadow-[0_0_15px_rgba(37,99,235,0.8)]"
+          ></div>
+          <p class="text-gray-400 max-w-2xl mx-auto">
+            Hasil karya terbaik yang menggabungkan estetika desain dan kekuatan
+            logika programming.
+          </p>
+        </div>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           <!-- Website 1 -->
           <div
-            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+            class="group relative overflow-hidden rounded-3xl border border-gray-800 bg-slate-900 shadow-2xl transition-all duration-500"
           >
             <img
-              src="jual-audio.png"
+              src="assets/jual-audio.webp"
               alt="Website Jual Audio"
-              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              class="w-full h-72 object-cover transform group-hover:scale-110 transition duration-700 opacity-80 group-hover:opacity-100"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+              class="absolute inset-0 bg-gradient-to-t from-[#030712] via-[#030712]/40 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 transform translate-y-4 group-hover:translate-y-0"
             >
-              <span class="text-purple-400 text-sm font-semibold mb-2"
+              <span
+                class="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3"
                 >Product Showcase</span
               >
-              <h3 class="text-white text-xl font-bold">Jual Audio</h3>
-              <p class="text-gray-300 text-sm mt-2">
-                Katalog produk audio online yang elegan untuk menampilkan
-                koleksi peralatan audio profesional secara eksklusif.
+              <h3 class="text-white text-2xl font-bold">Jual Audio</h3>
+              <p
+                class="text-gray-400 text-sm mt-3 leading-relaxed transform translate-y-4 group-hover:translate-y-0 transition duration-300"
+              >
+                Katalog produk audio kelas atas dengan interface yang memanjakan
+                mata dan performa super cepat.
               </p>
             </div>
           </div>
 
           <!-- Website 2 -->
           <div
-            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+            class="group relative overflow-hidden rounded-3xl border border-gray-800 bg-slate-900 shadow-2xl transition-all duration-500"
           >
             <img
-              src="aneka-komkar.png"
+              src="assets/aneka-komkar.webp"
               alt="Website Aneka Komkar"
-              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              class="w-full h-72 object-cover transform group-hover:scale-110 transition duration-700 opacity-80 group-hover:opacity-100"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+              class="absolute inset-0 bg-gradient-to-t from-[#030712] via-[#030712]/40 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 transform translate-y-4 group-hover:translate-y-0"
             >
-              <span class="text-purple-400 text-sm font-semibold mb-2"
+              <span
+                class="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3"
                 >Company Profile</span
               >
-              <h3 class="text-white text-xl font-bold">Aneka Komkar</h3>
-              <p class="text-gray-300 text-sm mt-2">
-                Website profil perusahaan manufaktur karet yang modern dan
-                profesional untuk memperkuat branding digital.
+              <h3 class="text-white text-2xl font-bold">Aneka Komkar</h3>
+              <p
+                class="text-gray-400 text-sm mt-3 leading-relaxed transform translate-y-4 group-hover:translate-y-0 transition duration-300"
+              >
+                Wajah digital manufaktur karet terpercaya, dibangun dengan
+                arsitektur modern yang profesional.
               </p>
             </div>
           </div>
 
-          <!-- QR Generator -->
+          <!-- QR -->
           <div
-            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+            class="group relative overflow-hidden rounded-3xl border border-gray-800 bg-slate-900 shadow-2xl transition-all duration-500"
           >
             <img
-              src="modqr-package.png"
+              src="assets/modqr-package.webp"
               alt="ModQR Generator"
-              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              class="w-full h-72 object-cover transform group-hover:scale-110 transition duration-700 opacity-80 group-hover:opacity-100"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+              class="absolute inset-0 bg-gradient-to-t from-[#030712] via-[#030712]/40 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 transform translate-y-4 group-hover:translate-y-0"
             >
-              <span class="text-blue-400 text-sm font-semibold mb-2"
+              <span
+                class="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3"
                 >QR Generator</span
               >
-              <h3 class="text-white text-xl font-bold">ModQR</h3>
-              <p class="text-gray-300 text-sm mt-2">
-                Solusi kustom untuk pembuatan kode QR secara efisien dan cepat
-                guna keperluan operasional bisnis.
-              </p>
-            </div>
-          </div>
-
-          <!-- App 1 -->
-          <div
-            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
-          >
-            <img
-              src="otonometer.jpg"
-              alt="Otonometer App"
-              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
-            />
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
-            >
-              <span class="text-green-400 text-sm font-semibold mb-2"
-                >Mobile App</span
+              <h3 class="text-white text-2xl font-bold">ModQR</h3>
+              <p
+                class="text-gray-400 text-sm mt-3 leading-relaxed transform translate-y-4 group-hover:translate-y-0 transition duration-300"
               >
-              <h3 class="text-white text-xl font-bold">Otonometer</h3>
-              <p class="text-gray-300 text-sm mt-2">
-                Aplikasi visualisasi data otonomi daerah yang menyederhanakan
-                pemantauan statistik bagi pemerintah daerah.
+                Solusi otomasi pembuatan kode QR kustom untuk mempercepat alur
+                kerja logistik dan inventaris.
               </p>
             </div>
           </div>
 
-          <!-- App 2 (Yometu) -->
+          <!-- Otonometer -->
           <div
-            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+            class="group relative overflow-hidden rounded-3xl border border-gray-800 bg-slate-900 shadow-2xl transition-all duration-500"
           >
             <img
-              src="yometu-app.jpg"
-              alt="Yometu App"
-              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              src="assets/otonometer.webp"
+              alt="Otonometer App"
+              class="w-full h-72 object-cover transform group-hover:scale-110 transition duration-700 opacity-80 group-hover:opacity-100"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+              class="absolute inset-0 bg-gradient-to-t from-[#030712] via-[#030712]/40 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 transform translate-y-4 group-hover:translate-y-0"
             >
-              <span class="text-green-400 text-sm font-semibold mb-2"
+              <span
+                class="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3"
+                >Industrial App</span
+              >
+              <h3 class="text-white text-2xl font-bold">Otonometer</h3>
+              <p
+                class="text-gray-400 text-sm mt-3 leading-relaxed transform translate-y-4 group-hover:translate-y-0 transition duration-300"
+              >
+                Dashboard monitoring data otonomi pemerintah daerah dengan
+                visualisasi statistik tingkat tinggi.
+              </p>
+            </div>
+          </div>
+
+          <!-- Yometu -->
+          <div
+            class="group relative overflow-hidden rounded-3xl border border-gray-800 bg-slate-900 shadow-2xl transition-all duration-500"
+          >
+            <img
+              src="assets/yometu-app.webp"
+              alt="Yometu App"
+              class="w-full h-72 object-cover transform group-hover:scale-110 transition duration-700 opacity-80 group-hover:opacity-100"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-[#030712] via-[#030712]/40 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 transform translate-y-4 group-hover:translate-y-0"
+            >
+              <span
+                class="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3"
                 >Gamified Event App</span
               >
-              <h3 class="text-white text-xl font-bold">Yometu</h3>
-              <p class="text-gray-300 text-sm mt-2">
-                Sistem checkpoint event interaktif; peserta harus menyelesaikan
-                misi di setiap pos dan scan QR untuk klaim reward.
+              <h3 class="text-white text-2xl font-bold">Yometu</h3>
+              <p
+                class="text-gray-400 text-sm mt-3 leading-relaxed transform translate-y-4 group-hover:translate-y-0 transition duration-300"
+              >
+                Aplikasi pemicu engagement di event dengan alur misi pos-ke-pos
+                berbasis scan kode.
               </p>
             </div>
           </div>
 
-          <!-- App 3 (MTA AYC) -->
+          <!-- MTA -->
           <div
-            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+            class="group relative overflow-hidden rounded-3xl border border-gray-800 bg-slate-900 shadow-2xl transition-all duration-500"
           >
             <img
-              src="mta-ayc-app.png"
-              alt="AYC Mall Taman Anggrek App"
-              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+              src="assets/mta-ayc-app.webp"
+              alt="AYC Mall Taman Anggrek"
+              class="w-full h-72 object-cover transform group-hover:scale-110 transition duration-700 opacity-80 group-hover:opacity-100"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+              class="absolute inset-0 bg-gradient-to-t from-[#030712] via-[#030712]/40 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 transform translate-y-4 group-hover:translate-y-0"
             >
-              <span class="text-green-400 text-sm font-semibold mb-2"
-                >Loyalty & Rewards</span
+              <span
+                class="text-blue-400 text-xs font-bold uppercase tracking-widest mb-3"
+                >Mall Loyalty App</span
               >
-              <h3 class="text-white text-xl font-bold">MTA AYC</h3>
-              <p class="text-gray-300 text-sm mt-2">
-                Aplikasi official Mall Taman Anggrek untuk pengumpulan koin dari
-                transaksi belanja guna mendapatkan diskon eksklusif.
+              <h3 class="text-white text-2xl font-bold">MTA AYC</h3>
+              <p
+                class="text-gray-400 text-sm mt-3 leading-relaxed transform translate-y-4 group-hover:translate-y-0 transition duration-300"
+              >
+                Sistem poin belanja digital untuk ekosistem Mall Taman Anggrek
+                dengan fitur loyalitas yang masif.
               </p>
             </div>
           </div>
@@ -464,89 +639,88 @@
     </section>
 
     <!-- Alur Kerja -->
-    <section class="py-20 px-4 bg-white">
+    <section class="py-24 px-4 bg-[#0a0f1d] border-y border-gray-800/30">
       <div class="max-w-5xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
-          Cara Kerja Kami
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+          Eksekusi Terencana
         </h2>
-        <p class="text-gray-600 text-center mb-12">
-          Proses sederhana, hasil maksimal
-        </p>
 
-        <div class="space-y-8">
-          <div class="flex items-start">
+        <div
+          class="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-blue-600 before:via-blue-600/20 before:to-transparent"
+        >
+          <!-- Step 1 -->
+          <div
+            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
+          >
             <div
-              class="flex-shrink-0 w-12 h-12 bg-purple-600 text-white rounded-full flex items-center justify-center font-bold text-lg mr-6"
+              class="flex items-center justify-center w-10 h-10 rounded-full border border-blue-500 bg-[#030712] text-blue-400 font-bold shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
             >
               1
             </div>
-            <div>
-              <h3 class="text-xl font-bold mb-2">
-                Konsultasi & Analisis Kebutuhan
-              </h3>
-              <p class="text-gray-600">
-                Kami dengar kebutuhan bisnis Anda, diskusi solusi terbaik, dan
-                berikan estimasi waktu serta biaya secara transparan.
+            <div
+              class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-2xl glow-border"
+            >
+              <h3 class="font-bold text-blue-400 mb-2">Audit & Strategi</h3>
+              <p class="text-gray-400 text-sm">
+                Validasi kebutuhan bisnis, pemetaan arsitektur, dan penetapan
+                KPI projek yang terukur.
               </p>
             </div>
           </div>
-
-          <div class="flex items-start">
+          <!-- Step 2 -->
+          <div
+            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
+          >
             <div
-              class="flex-shrink-0 w-12 h-12 bg-purple-600 text-white rounded-full flex items-center justify-center font-bold text-lg mr-6"
+              class="flex items-center justify-center w-10 h-10 rounded-full border border-blue-500 bg-[#030712] text-blue-400 font-bold shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
             >
               2
             </div>
-            <div>
-              <h3 class="text-xl font-bold mb-2">Perencanaan & Desain</h3>
-              <p class="text-gray-600">
-                Kami buat blueprint projek, mockup desain (jika diperlukan), dan
-                timeline pengerjaan yang jelas untuk persetujuan Anda.
+            <div
+              class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-2xl glow-border"
+            >
+              <h3 class="font-bold text-blue-400 mb-2">Design Mastery</h3>
+              <p class="text-gray-400 text-sm">
+                Pembuatan mockup UX yang intuitif dan UI yang visualmente
+                premium serta modern.
               </p>
             </div>
           </div>
-
-          <div class="flex items-start">
+          <!-- Step 3 -->
+          <div
+            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
+          >
             <div
-              class="flex-shrink-0 w-12 h-12 bg-purple-600 text-white rounded-full flex items-center justify-center font-bold text-lg mr-6"
+              class="flex items-center justify-center w-10 h-10 rounded-full border border-blue-500 bg-[#030712] text-blue-400 font-bold shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
             >
               3
             </div>
-            <div>
-              <h3 class="text-xl font-bold mb-2">Development & Testing</h3>
-              <p class="text-gray-600">
-                Tim kami mulai coding, integrasi sistem, dan testing menyeluruh.
-                Anda bisa melihat progress secara berkala.
+            <div
+              class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-2xl glow-border"
+            >
+              <h3 class="font-bold text-blue-400 mb-2">Development Sprint</h3>
+              <p class="text-gray-400 text-sm">
+                Fase coding agresif dengan integrasi fitur cerdas dan testing
+                fungsionalitas ketat.
               </p>
             </div>
           </div>
-
-          <div class="flex items-start">
+          <!-- Step 4 -->
+          <div
+            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
+          >
             <div
-              class="flex-shrink-0 w-12 h-12 bg-purple-600 text-white rounded-full flex items-center justify-center font-bold text-lg mr-6"
+              class="flex items-center justify-center w-10 h-10 rounded-full border border-blue-500 bg-[#030712] text-blue-400 font-bold shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-[0_0_15px_rgba(59,130,246,0.5)]"
             >
               4
             </div>
-            <div>
-              <h3 class="text-xl font-bold mb-2">Deployment & Handover</h3>
-              <p class="text-gray-600">
-                Projek di-deploy ke server production, training singkat untuk
-                tim Anda, dan dokumentasi lengkap diserahkan.
-              </p>
-            </div>
-          </div>
-
-          <div class="flex items-start">
             <div
-              class="flex-shrink-0 w-12 h-12 bg-purple-600 text-white rounded-full flex items-center justify-center font-bold text-lg mr-6"
+              class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-2xl glow-border"
             >
-              5
-            </div>
-            <div>
-              <h3 class="text-xl font-bold mb-2">Support & Maintenance</h3>
-              <p class="text-gray-600">
-                Kami tetap standby untuk support teknis, update sistem, dan
-                pengembangan fitur tambahan di masa depan.
+              <h3 class="font-bold text-blue-400 mb-2">Battle Launch</h3>
+              <p class="text-gray-400 text-sm">
+                Deployment ke server production dengan optimasi performa dan
+                setup backup otomatis.
               </p>
             </div>
           </div>
@@ -555,140 +729,314 @@
     </section>
 
     <!-- Paket Layanan -->
-    <section
-      id="paket"
-      class="py-20 px-4 bg-gradient-to-br from-purple-50 to-blue-50"
-    >
+    <section id="paket" class="py-24 px-4 bg-[#030712] overflow-hidden">
       <div class="max-w-7xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
-          Paket Layanan
-        </h2>
-        <p class="text-gray-600 text-center mb-12">
-          Pilih paket yang sesuai dengan kebutuhan bisnis Anda
-        </p>
+        <div class="text-center mb-20 relative">
+          <h2 class="text-3xl md:text-5xl font-extrabold mb-6 tracking-tight">
+            Investasi Digital
+          </h2>
+          <p class="text-gray-500 text-lg">
+            Sesuaikan solusi dengan skala bisnis Anda saat ini.
+          </p>
+          <div
+            class="absolute -top-10 left-1/2 -translate-x-1/2 w-48 h-48 bg-blue-600/10 blur-[100px] rounded-full -z-10"
+          ></div>
+        </div>
 
-        <div class="grid md:grid-cols-3 gap-8">
+        <div class="grid lg:grid-cols-3 gap-8 items-stretch">
           <!-- Starter -->
-          <div class="bg-white p-8 rounded-xl shadow-lg">
-            <h3 class="text-2xl font-bold mb-2">Starter</h3>
-            <p class="text-gray-600 mb-6">Cocok untuk bisnis yang baru mulai</p>
-            <div class="text-4xl font-bold mb-6">
-              Mulai dari <span class="text-purple-600">300rb</span>
+          <div
+            class="p-8 rounded-3xl glass-card flex flex-col hover:scale-[1.02] transition duration-300"
+          >
+            <span
+              class="text-blue-400 font-bold text-sm tracking-widest uppercase mb-4"
+              >The Launchpad</span
+            >
+            <h3 class="text-3xl font-bold mb-4">Starter</h3>
+            <div class="text-4xl font-bold mb-8 text-white">
+              IDR 300K<span class="text-sm text-gray-500 font-normal">
+                / start</span
+              >
             </div>
-            <ul class="space-y-3 mb-8">
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Landing page profesional</span>
+            <ul class="space-y-4 mb-10 flex-grow">
+              <li class="flex items-center gap-3 text-gray-400">
+                <svg
+                  class="w-5 h-5 text-blue-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Single Page Landing Page
               </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Responsive design</span>
+              <li class="flex items-center gap-3 text-gray-400">
+                <svg
+                  class="w-5 h-5 text-blue-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Responsive Web Design
               </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Form kontak & WhatsApp</span>
+              <li class="flex items-center gap-3 text-gray-400">
+                <svg
+                  class="w-5 h-5 text-blue-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                WhatsApp Integration
               </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Domain & hosting 1 tahun</span>
+              <li class="flex items-center gap-3 text-gray-400">
+                <svg
+                  class="w-5 h-5 text-blue-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Fast Delivery (2-3 Days)
               </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>SSL gratis</span>
+              <li class="flex items-center gap-3 text-gray-400">
+                <svg
+                  class="w-5 h-5 text-blue-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                SSL Certificate Included
               </li>
             </ul>
             <a
-              href="https://wa.me/6285714129324?text=Halo%20JunaStack,%20saya%20tertarik%20dengan%20paket%20Starter"
+              href="https://wa.me/6285714129324"
               target="_blank"
-              class="w-full bg-gray-200 text-gray-800 py-3 rounded-lg font-semibold hover:bg-gray-300 transition inline-block text-center"
-              >Pilih Paket</a
+              class="w-full py-4 rounded-xl border border-gray-700 font-bold hover:bg-slate-800 transition text-center"
+              >Mulai Projek</a
             >
           </div>
 
           <!-- Professional -->
           <div
-            class="bg-gradient-to-br from-purple-600 to-blue-600 text-white p-8 rounded-xl shadow-2xl transform scale-105"
+            class="p-8 rounded-3xl bg-blue-600 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.4)] relative flex flex-col transform lg:-translate-y-4 hover:scale-[1.03] transition duration-300"
           >
             <div
-              class="bg-yellow-400 text-purple-900 text-xs font-bold px-3 py-1 rounded-full inline-block mb-4"
+              class="absolute top-0 right-10 bg-yellow-400 text-black text-xs font-black px-4 py-1.5 rounded-b-xl uppercase tracking-tighter shadow-lg"
             >
-              PALING POPULER
+              Most Effective
             </div>
-            <h3 class="text-2xl font-bold mb-2">Professional</h3>
-            <p class="mb-6">Untuk bisnis yang ingin berkembang</p>
-            <div class="text-4xl font-bold mb-6">
-              Mulai dari <span class="text-yellow-300">1,5 juta</span>
+            <span
+              class="text-blue-100 font-bold text-sm tracking-widest uppercase mb-4"
+              >The Expansion</span
+            >
+            <h3 class="text-3xl font-bold mb-4">Professional</h3>
+            <div class="text-4xl font-bold mb-8 text-white">
+              IDR 1.5Jt<span class="text-sm text-blue-100 font-normal">
+                / start</span
+              >
             </div>
-            <ul class="space-y-3 mb-8">
-              <li class="flex items-start">
-                <span class="mr-2">✓</span>
-                <span>Website multi-halaman</span>
+            <ul class="space-y-4 mb-10 flex-grow">
+              <li class="flex items-center gap-3 text-white font-medium">
+                <svg
+                  class="w-5 h-5 text-yellow-300 fill-current"
+                  viewBox="0 0 20 20"
+                >
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                  ></path>
+                </svg>
+                Up to 10 Pages Dynamic Website
               </li>
-              <li class="flex items-start">
-                <span class="mr-2">✓</span>
-                <span>CMS untuk update konten</span>
+              <li class="flex items-center gap-3 text-white/90">
+                <svg
+                  class="w-5 h-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Custom CMS (Easy Content Update)
               </li>
-              <li class="flex items-start">
-                <span class="mr-2">✓</span>
-                <span>Integrasi payment gateway</span>
+              <li class="flex items-center gap-3 text-white/90">
+                <svg
+                  class="w-5 h-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Domain .com & Hosting 1 Year
               </li>
-              <li class="flex items-start">
-                <span class="mr-2">✓</span>
-                <span>SEO optimization</span>
+              <li class="flex items-center gap-3 text-white/90">
+                <svg
+                  class="w-5 h-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Advanced SEO & Analytics Setup
               </li>
-              <li class="flex items-start">
-                <span class="mr-2">✓</span>
-                <span>Google Analytics</span>
-              </li>
-              <li class="flex items-start">
-                <span class="mr-2">✓</span>
-                <span>Support 3 bulan</span>
+              <li class="flex items-center gap-3 text-white/90">
+                <svg
+                  class="w-5 h-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Premium Maintenance (3 Months)
               </li>
             </ul>
             <a
-              href="https://wa.me/6285714129324?text=Halo%20JunaStack,%20saya%20tertarik%20dengan%20paket%20Professional"
+              href="https://wa.me/6285714129324"
               target="_blank"
-              class="w-full bg-white text-purple-600 py-3 rounded-lg font-semibold hover:bg-gray-100 transition inline-block text-center"
-              >Pilih Paket</a
+              class="w-full py-4 rounded-xl bg-white text-blue-600 font-black hover:bg-slate-100 transition text-center shadow-xl"
+              >Ambil Paket Ini</a
             >
           </div>
 
           <!-- Enterprise -->
-          <div class="bg-white p-8 rounded-xl shadow-lg">
-            <h3 class="text-2xl font-bold mb-2">Enterprise</h3>
-            <p class="text-gray-600 mb-6">Solusi lengkap untuk skala besar</p>
-            <div class="text-4xl font-bold mb-6 text-purple-600">Custom</div>
-            <ul class="space-y-3 mb-8">
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Web app custom</span>
+          <div
+            class="p-8 rounded-3xl glass-card flex flex-col hover:scale-[1.02] transition duration-300"
+          >
+            <span
+              class="text-indigo-400 font-bold text-sm tracking-widest uppercase mb-4"
+              >The Empire</span
+            >
+            <h3 class="text-3xl font-bold mb-4">Enterprise</h3>
+            <div class="text-4xl font-bold mb-8 text-white">
+              Custom<span class="text-sm text-gray-500 font-normal">
+                / quote</span
+              >
+            </div>
+            <ul class="space-y-4 mb-10 flex-grow text-gray-400">
+              <li class="flex items-center gap-3">
+                <svg
+                  class="w-5 h-5 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Extended Custom Systems
               </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Sistem otomasi bisnis</span>
+              <li class="flex items-center gap-3">
+                <svg
+                  class="w-5 h-5 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Advanced AI & CRM Modules
               </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Integrasi multi-platform</span>
+              <li class="flex items-center gap-3">
+                <svg
+                  class="w-5 h-5 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Scalable Server Infrastructure
               </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Dedicated server setup</span>
-              </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Ongoing maintenance</span>
-              </li>
-              <li class="flex items-start">
-                <span class="text-green-500 mr-2">✓</span>
-                <span>Priority support 24/7</span>
+              <li class="flex items-center gap-3">
+                <svg
+                  class="w-5 h-5 text-indigo-500"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                24/7 VIP Dedicated Support
               </li>
             </ul>
             <a
-              href="https://wa.me/6285714129324?text=Halo%20JunaStack,%20saya%20tertarik%20dengan%20paket%20Enterprise"
+              href="https://wa.me/6285714129324"
               target="_blank"
-              class="w-full bg-gray-200 text-gray-800 py-3 rounded-lg font-semibold hover:bg-gray-300 transition inline-block text-center"
-              >Hubungi Kami</a
+              class="w-full py-4 rounded-xl border border-gray-700 font-bold hover:bg-indigo-900/30 hover:border-indigo-500 transition text-center"
+              >Konsultasi Khusus</a
             >
           </div>
         </div>
@@ -696,65 +1044,40 @@
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="py-20 px-4 bg-white">
+    <section id="faq" class="py-24 px-4 bg-[#0a0f1d]">
       <div class="max-w-4xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
-          Pertanyaan Umum
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">
+          Frequently Asked
         </h2>
-        <p class="text-gray-600 text-center mb-12">
-          Jawaban untuk pertanyaan yang sering ditanyakan
-        </p>
-
         <div class="space-y-4">
-          <div class="bg-gray-50 p-6 rounded-lg">
-            <h3 class="font-bold text-lg mb-2">
+          <div class="glass-card p-6 rounded-2xl glow-border">
+            <h3 class="font-bold text-lg mb-3 text-blue-400">
               Berapa lama waktu pengerjaan projek?
             </h3>
-            <p class="text-gray-600">
-              Tergantung kompleksitas projek. Landing page sederhana bisa
-              selesai 3-5 hari kerja, website lengkap 2-4 minggu, dan sistem
-              custom 1-3 bulan. Kami selalu berikan timeline yang jelas di awal.
+            <p class="text-gray-400 leading-relaxed">
+              Tergantung kompleksitas. Landing page bisa selesai 3-5 hari. Web
+              app kompleks atau sistem enterprise bisa 1-3 bulan. Kami bekerja
+              dengan sprint yang padat untuk memastikan kualitas dan kecepatan.
             </p>
           </div>
-
-          <div class="bg-gray-50 p-6 rounded-lg">
-            <h3 class="font-bold text-lg mb-2">
-              Apakah saya bisa request revisi?
+          <div class="glass-card p-6 rounded-2xl glow-border">
+            <h3 class="font-bold text-lg mb-3 text-blue-400">
+              Bagaimana dukungan purna jual?
             </h3>
-            <p class="text-gray-600">
-              Tentu! Setiap paket sudah termasuk revisi sesuai kesepakatan. Kami
-              pastikan hasil akhir sesuai ekspektasi Anda sebelum launching.
+            <p class="text-gray-400 leading-relaxed">
+              Semua projek bergaransi maintenance & bug fixing hingga 3 bulan
+              (tergantung paket). Kami tidak meninggalkan klien sendirian
+              setelah launching.
             </p>
           </div>
-
-          <div class="bg-gray-50 p-6 rounded-lg">
-            <h3 class="font-bold text-lg mb-2">Bagaimana sistem pembayaran?</h3>
-            <p class="text-gray-600">
-              Biasanya 30% di awal sebagai down payment, 70% setelah projek
-              selesai dan Anda puas dengan hasilnya. Untuk projek besar, bisa
-              dicicil per milestone.
-            </p>
-          </div>
-
-          <div class="bg-gray-50 p-6 rounded-lg">
-            <h3 class="font-bold text-lg mb-2">
-              Apakah ada garansi atau maintenance?
+          <div class="glass-card p-6 rounded-2xl glow-border">
+            <h3 class="font-bold text-lg mb-3 text-blue-400">
+              Arsitektur apa yang digunakan?
             </h3>
-            <p class="text-gray-600">
-              Ya, semua projek include garansi bug fixing 1-3 bulan tergantung
-              paket. Untuk maintenance jangka panjang, kami sediakan paket
-              terpisah yang bisa disesuaikan.
-            </p>
-          </div>
-
-          <div class="bg-gray-50 p-6 rounded-lg">
-            <h3 class="font-bold text-lg mb-2">
-              Saya tidak paham teknis, apakah tetap bisa?
-            </h3>
-            <p class="text-gray-600">
-              Justru itu spesialisasi kami! Kami jelaskan semua dengan bahasa
-              yang mudah dipahami. Anda cukup sampaikan kebutuhan bisnis, kami
-              yang handle teknisnya.
+            <p class="text-gray-400 leading-relaxed">
+              Kami menggunakan Cutting-edge Tech Stack (React/NextJS, Svelte,
+              Tailwind, Go/NodeJS) untuk memastikan website Anda masa
+              depan-siap, cepat di semua perangkat, dan mudah di-scale.
             </p>
           </div>
         </div>
@@ -762,49 +1085,85 @@
     </section>
 
     <!-- Final CTA -->
-    <section
-      class="py-20 px-4 bg-gradient-to-r from-purple-600 to-blue-600 text-white"
-    >
-      <div class="max-w-4xl mx-auto text-center">
-        <h2 class="text-3xl md:text-5xl font-bold mb-6">
-          Siap Wujudkan Digital Transformation Bisnis Anda?
+    <section class="py-32 px-4 relative overflow-hidden">
+      <div
+        class="absolute inset-0 bg-blue-600 rounded-[3rem_3rem_0_0] rotate-1 translate-y-20 scale-125 md:scale-110 opacity-10"
+      ></div>
+      <div
+        class="max-w-5xl mx-auto text-center relative z-10 glass-card p-16 rounded-[3rem] border-blue-500/20 shadow-[0_0_100px_rgba(37,99,235,0.15)]"
+      >
+        <h2 class="text-4xl md:text-6xl font-black mb-8 leading-tight">
+          Mulai Revolusi Digital<br />
+          Bisnis Anda Hari Ini.
         </h2>
-        <p class="text-xl mb-8 opacity-90">
-          Konsultasi gratis untuk membahas kebutuhan dan solusi terbaik untuk
-          bisnis Anda
+        <p class="text-xl mb-12 text-gray-400 font-medium">
+          Jangan biarkan pesaing Anda melaju lebih dulu dengan teknologi yang
+          lebih baik.
         </p>
         <a
-          href="https://wa.me/6285714129324?text=Halo%20JunaStack,%20saya%20ingin%20konsultasi%20tentang%20layanan%20digital"
+          href="https://wa.me/6285714129324?text=Halo%20JunaStack,%20saya%20siap%20membangun%20solusi%20digital"
           target="_blank"
-          class="bg-white text-purple-600 px-10 py-4 rounded-lg text-lg font-bold hover:bg-gray-100 transition transform hover:scale-105 shadow-2xl inline-block"
+          class="bg-blue-600 text-white px-12 py-5 rounded-2xl text-xl font-black hover:bg-blue-500 transition shadow-[0_0_40px_rgba(37,99,235,0.4)] glow-button inline-block"
         >
-          Konsultasi Gratis Sekarang →
+          Bangun Sekarang →
         </a>
       </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12 px-4">
-      <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
-        <div>
-          <h3 class="text-2xl font-bold gradient-text mb-4">JunaStack</h3>
-          <p class="text-gray-400">
-            Solusi digital profesional untuk bisnis modern. Kami bantu wujudkan
-            ide Anda menjadi kenyataan.
+    <footer
+      class="bg-[#030712] text-white py-16 px-4 border-t border-gray-800/50"
+    >
+      <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+        <div class="md:col-span-2">
+          <div class="mb-2">
+            <img
+              src="assets/logo-transparent.png"
+              alt="JunaStack Logo"
+              class="h-36 w-auto"
+            />
+          </div>
+          <p class="text-gray-500 max-w-sm text-lg leading-relaxed">
+            Menghadirkan solusi teknologi mutakhir untuk memberdayakan bisnis di
+            era digital. Kecepatan, Keamanan, dan Skalabilitas adalah DNA kami.
           </p>
         </div>
         <div>
-          <h4 class="font-bold mb-4">Layanan</h4>
-          <ul class="space-y-2 text-gray-400">
-            <li>Website Development</li>
-            <li>Otomasi Bisnis</li>
-            <li>Server & Deployment</li>
-            <li>Konsultasi IT</li>
+          <h4
+            class="font-bold mb-6 text-white uppercase tracking-widest text-sm"
+          >
+            Layanan
+          </h4>
+          <ul class="space-y-4 text-gray-500">
+            <li>
+              <a href="#layanan" class="hover:text-blue-400 transition"
+                >Web Development</a
+              >
+            </li>
+            <li>
+              <a href="#layanan" class="hover:text-blue-400 transition"
+                >Business Automation</a
+              >
+            </li>
+            <li>
+              <a href="#layanan" class="hover:text-blue-400 transition"
+                >Cloud & DevOps</a
+              >
+            </li>
+            <li>
+              <a href="#layanan" class="hover:text-blue-400 transition"
+                >IT Consulting</a
+              >
+            </li>
           </ul>
         </div>
         <div>
-          <h4 class="font-bold mb-4">Kontak</h4>
-          <ul class="space-y-2 text-gray-400">
+          <h4
+            class="font-bold mb-6 text-white uppercase tracking-widest text-sm"
+          >
+            Follow Us
+          </h4>
+          <ul class="space-y-4 text-gray-500">
             <li>Email: arjunanda.dev@gmail.com</li>
             <li>WhatsApp: +62 857-1412-9324</li>
             <li>Jakarta, Indonesia</li>
@@ -812,21 +1171,17 @@
         </div>
       </div>
       <div
-        class="max-w-7xl mx-auto mt-8 pt-8 border-t border-gray-800 text-center text-gray-400 text-sm"
+        class="max-w-7xl mx-auto mt-16 pt-8 border-t border-gray-800/50 flex flex-col md:flex-row justify-between items-center gap-4 text-gray-600 text-sm"
       >
         <p>&copy; 2026 JunaStack. All rights reserved.</p>
+        <div class="flex gap-8">
+          <a href="#" class="hover:text-blue-400">Terms of Service</a>
+          <a href="#" class="hover:text-blue-400">Privacy Policy</a>
+        </div>
       </div>
     </footer>
 
     <script>
-      // Smooth scroll untuk button CTA
-      document.querySelectorAll("button").forEach((button) => {
-        button.addEventListener("click", function () {
-          console.log("Button clicked:", this.textContent);
-          // Di sini bisa ditambahkan link ke WhatsApp atau form
-        });
-      });
-
       // Animation on scroll
       const observerOptions = {
         threshold: 0.1,
@@ -844,8 +1199,8 @@
 
       document.querySelectorAll("section > div").forEach((el) => {
         el.style.opacity = "0";
-        el.style.transform = "translateY(20px)";
-        el.style.transition = "all 0.6s ease-out";
+        el.style.transform = "translateY(40px)";
+        el.style.transition = "all 0.8s cubic-bezier(0.4, 0, 0.2, 1)";
         observer.observe(el);
       });
     </script>
