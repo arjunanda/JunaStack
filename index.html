@@ -3,9 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Solusi Digital Profesional</title>
+    <title>
+      JunaStack - Solusi Digital Profesional: Website, Otomasi & Server
+    </title>
+    <meta
+      name="description"
+      content="JunaStack menyediakan solusi digital profesional mulai dari pembuatan website, tools otomasi bisnis, hingga setup server dan deployment. Cepat, aman, dan siap scale."
+    />
+    <meta
+      name="keywords"
+      content="JunaStack, jasa pembuatan website, otomasi bisnis, setup server, software house jakarta, web development, bot whatsapp, digital solution"
+    />
+    <meta name="author" content="JunaStack" />
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
+      html {
+        scroll-behavior: smooth;
+      }
       @keyframes fadeInUp {
         from {
           opacity: 0;
@@ -32,12 +46,37 @@
     <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between items-center h-16">
-          <div class="text-2xl font-bold gradient-text">JunaStack</div>
+          <div class="flex items-center gap-8">
+            <a href="#" class="text-2xl font-bold gradient-text">JunaStack</a>
+            <div class="hidden md:flex items-center gap-6">
+              <a
+                href="#layanan"
+                class="text-gray-600 hover:text-purple-600 transition font-medium"
+                >Layanan</a
+              >
+              <a
+                href="#portfolio"
+                class="text-gray-600 hover:text-purple-600 transition font-medium"
+                >Portofolio</a
+              >
+              <a
+                href="#paket"
+                class="text-gray-600 hover:text-purple-600 transition font-medium"
+                >Harga</a
+              >
+              <a
+                href="#faq"
+                class="text-gray-600 hover:text-purple-600 transition font-medium"
+                >FAQ</a
+              >
+            </div>
+          </div>
           <div class="flex items-center gap-4">
             <a
               href="https://github.com/arjunanda"
               target="_blank"
               class="text-gray-600 hover:text-gray-900 transition"
+              title="GitHub Profile"
             >
               <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                 <path
@@ -50,7 +89,7 @@
             <a
               href="https://wa.me/6285714129324"
               target="_blank"
-              class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition"
+              class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition font-medium"
             >
               Hubungi Kami
             </a>
@@ -86,7 +125,7 @@
     </section>
 
     <!-- Layanan Utama -->
-    <section class="py-20 px-4 bg-white">
+    <section id="layanan" class="py-20 px-4 bg-white">
       <div class="max-w-7xl mx-auto">
         <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
           Layanan Kami
@@ -226,7 +265,7 @@
     </section>
 
     <!-- Keunggulan -->
-    <section class="py-20 px-4 bg-gray-50">
+    <section id="keunggulan" class="py-20 px-4 bg-gray-50">
       <div class="max-w-7xl mx-auto">
         <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
           Kenapa Pilih Kami?
@@ -267,6 +306,158 @@
               Infrastruktur yang fleksibel, siap berkembang seiring pertumbuhan
               bisnis Anda.
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 px-4 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+          Portofolio Kami
+        </h2>
+        <p class="text-gray-600 text-center mb-12">
+          Beberapa projek yang telah kami selesaikan dengan kualitas terbaik
+        </p>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Website 1 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+          >
+            <img
+              src="jual-audio.png"
+              alt="Website Jual Audio"
+              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+            >
+              <span class="text-purple-400 text-sm font-semibold mb-2"
+                >Product Showcase</span
+              >
+              <h3 class="text-white text-xl font-bold">Jual Audio</h3>
+              <p class="text-gray-300 text-sm mt-2">
+                Katalog produk audio online yang elegan untuk menampilkan
+                koleksi peralatan audio profesional secara eksklusif.
+              </p>
+            </div>
+          </div>
+
+          <!-- Website 2 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+          >
+            <img
+              src="aneka-komkar.png"
+              alt="Website Aneka Komkar"
+              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+            >
+              <span class="text-purple-400 text-sm font-semibold mb-2"
+                >Company Profile</span
+              >
+              <h3 class="text-white text-xl font-bold">Aneka Komkar</h3>
+              <p class="text-gray-300 text-sm mt-2">
+                Website profil perusahaan manufaktur karet yang modern dan
+                profesional untuk memperkuat branding digital.
+              </p>
+            </div>
+          </div>
+
+          <!-- QR Generator -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+          >
+            <img
+              src="modqr-package.png"
+              alt="ModQR Generator"
+              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+            >
+              <span class="text-blue-400 text-sm font-semibold mb-2"
+                >QR Generator</span
+              >
+              <h3 class="text-white text-xl font-bold">ModQR</h3>
+              <p class="text-gray-300 text-sm mt-2">
+                Solusi kustom untuk pembuatan kode QR secara efisien dan cepat
+                guna keperluan operasional bisnis.
+              </p>
+            </div>
+          </div>
+
+          <!-- App 1 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+          >
+            <img
+              src="otonometer.jpg"
+              alt="Otonometer App"
+              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+            >
+              <span class="text-green-400 text-sm font-semibold mb-2"
+                >Mobile App</span
+              >
+              <h3 class="text-white text-xl font-bold">Otonometer</h3>
+              <p class="text-gray-300 text-sm mt-2">
+                Aplikasi visualisasi data otonomi daerah yang menyederhanakan
+                pemantauan statistik bagi pemerintah daerah.
+              </p>
+            </div>
+          </div>
+
+          <!-- App 2 (Yometu) -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+          >
+            <img
+              src="yometu-app.jpg"
+              alt="Yometu App"
+              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+            >
+              <span class="text-green-400 text-sm font-semibold mb-2"
+                >Gamified Event App</span
+              >
+              <h3 class="text-white text-xl font-bold">Yometu</h3>
+              <p class="text-gray-300 text-sm mt-2">
+                Sistem checkpoint event interaktif; peserta harus menyelesaikan
+                misi di setiap pos dan scan QR untuk klaim reward.
+              </p>
+            </div>
+          </div>
+
+          <!-- App 3 (MTA AYC) -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300"
+          >
+            <img
+              src="mta-ayc-app.png"
+              alt="AYC Mall Taman Anggrek App"
+              class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6"
+            >
+              <span class="text-green-400 text-sm font-semibold mb-2"
+                >Loyalty & Rewards</span
+              >
+              <h3 class="text-white text-xl font-bold">MTA AYC</h3>
+              <p class="text-gray-300 text-sm mt-2">
+                Aplikasi official Mall Taman Anggrek untuk pengumpulan koin dari
+                transaksi belanja guna mendapatkan diskon eksklusif.
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -364,7 +555,10 @@
     </section>
 
     <!-- Paket Layanan -->
-    <section class="py-20 px-4 bg-gradient-to-br from-purple-50 to-blue-50">
+    <section
+      id="paket"
+      class="py-20 px-4 bg-gradient-to-br from-purple-50 to-blue-50"
+    >
       <div class="max-w-7xl mx-auto">
         <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
           Paket Layanan
@@ -502,7 +696,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="py-20 px-4 bg-white">
+    <section id="faq" class="py-20 px-4 bg-white">
       <div class="max-w-4xl mx-auto">
         <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
           Pertanyaan Umum
@@ -611,8 +805,8 @@
         <div>
           <h4 class="font-bold mb-4">Kontak</h4>
           <ul class="space-y-2 text-gray-400">
-            <li>Email: hello@digisolve.id</li>
-            <li>WhatsApp: +62 812-3456-7890</li>
+            <li>Email: arjunanda.dev@gmail.com</li>
+            <li>WhatsApp: +62 857-1412-9324</li>
             <li>Jakarta, Indonesia</li>
           </ul>
         </div>
